@@ -16,11 +16,11 @@ Põhistsenaarium	:
 7.	Õppejõud võtab vastu registreerimised, mis on kooskõlas reegliga ja soovitatud tarkvaraga.
 8.	Tudengile kuvatakse materjalid ja ülesanned. Mõned ained näitavad kõik materjalid kohe, mõned annavad liigipääs iga nädala uue materjalile.
 9.	Tudeng kostab plaan ülesande täitmiseks äppis. Iga ülesanne annab punktid, ülesanne võib korduda sama aines, ülesanne annab erinevad punktid erinevates ainetes. 
-10. 	Äpp koostab 'ToDo', millel on kuupäev, tähtaeg, punktidu kogus, ülesannete kogus.
+10.	Äpp koostab 'ToDo', millel on kuupäev, tähtaeg, punktidu kogus, ülesannete kogus.
 11.	Tudeng esitab tehtud/läbitud ülesanned õigeaegselt. Varem esitamine võib teenida boonus punktid, hilinemine võib 'trahvi'(negatiivne boonus) punktid maha võta. Punktid laekuvad tudengi aine 'kontole' pärast kontrolli.
-12. 	'Õppejõud kontrollib ülesanned ja määrab punktid.
-13. 	'Õppejõud registreerib tulemused ÕISis
-14. 	'ÕIS registreerib aine sooritamise vahe- ja lõpptulemused.
+12.	Õppejõud kontrollib ülesanned ja määrab punktid.
+13.	Õppejõud registreerib tulemused ÕISis
+14.	ÕIS registreerib aine sooritamise vahe- ja lõpptulemused.
 	
 
 
